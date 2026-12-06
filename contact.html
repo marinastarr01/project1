@@ -35,7 +35,6 @@
 
 <main>
 
-    <!-- Contact Introduction Section -->
     <section>
         <div class="flexContainer">
             <div class="shadow flexItem">
@@ -45,41 +44,35 @@
         </div>
     </section>
 
+    <section id="jump1">
+ <div class="flexContainer">
+ <div class="shadow flexItem">
+ <form action="mailto:marinastarr2001@gmail.com" method="post" enctype="text/plain">
 
-    <!-- Contact Form Section -->
-    <section>
-        <div class="flexContainer">
+<label for="name">Full Name *</label><br>
+ <input type="text" id="name" name="name" value="Enter your full name"><br><br>
 
-            <div class="shadow flexItem">
-                <h2>Send us a Message</h2>
+<label for="email">Email Address *</label><br>
+<input type="email" id="email" name="email"><br><br>
 
-                <form>
-                    <p>Full Name *</p>
-                    <input type="text" placeholder="Enter your full name">
+<label for="subject">Subject *</label><br>
+<select id="subject" name="subject">
+<option value="medical">This email is medical in nature</option>
+<option value="personal">This email is personal in nature</option>
+<option value="group">This email is for a group</option>
+</select>
+<br><br>
 
-                    <p>Email Address *</p>
-                    <input type="email" placeholder="your.email@example.com">
+ <label for="message">Message *</label><br>
+<textarea id="message" name="message"></textarea><br><br>
 
-                    <p>Subject *</p>
-                    <select>
-                        <option>Select a subject</option>
-                        <option>General Question</option>
-                        <option>Technical Support</option>
-                        <option>Feedback</option>
-                        <option>Other</option>
-                    </select>
+<input type="submit" value="Send Message">
 
-                    <p>Message *</p>
-                    <textarea placeholder="Type your message here..."></textarea>
-
-                    <br><br>
-                    <button type="submit">Send Message</button>
-                </form>
-
+    </form>
+            </div>
             </div>
 
 
-            <!-- Contact Information -->
             <div class="shadow flexItem">
                 <h2>Contact Info</h2>
 
@@ -99,8 +92,7 @@
     </section>
 
 
-    <!-- Office Hours Section -->
-    <section>
+    <section id="jump2">
         <div class="flexContainer">
             <div class="shadow flexItem">
 
@@ -118,10 +110,10 @@
 
 <footer>
 
-    <p>© 2026 Student Portfolio. All rights reserved.</p>
-    <ul>
-                <li> Jump Link 1</li>
-                <li> Jump Link 2</li>
+    <p #footerText>© 2026 Student Portfolio. All rights reserved.</p>
+    <ul #footerNav>
+                <li><a href="#jump1"> Jump Link 1</a></li>
+                <li><a href="#jump2"> Jump Link 2</a></li>
             </ul>
 
 </footer>
